@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & Signup</title>
+  <link rel="stylesheet" href="index.css">
+  
+   
+</head>
+<body>
+
+  <div class="container" id="authBox">
+    <h2 id="formTitle">Login</h2>
+    <form id="authForm">
+      <input type="email" placeholder="Email" id="email" required>
+      <input type="password" placeholder="Password" id="password" required>
+      <button type="submit" id="submitBtn">Login</button>
+    </form>
+
+    <button class="google-btn" id="googleLogin">Continue with Google</button>
+
+    <span class="toggle-link" onclick="toggleForm()">Don’t have an account? Sign Up</span>
+
+    <p id="userInfo" style="margin-top:15px; color:green; font-size:14px;"></p>
+  </div>
+  
+ 
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  <script src="index.js"></script>
+
+
+
+</body>
+</html>
